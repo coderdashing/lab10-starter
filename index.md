@@ -11,7 +11,7 @@ __Dasarathi Narayanan's Test output__
 
 ![Test Picture][2]
 
-[2]: (https://securityscorecard.com/blog/what-is-https-and-why-is-it-essential-for-cybersecurity/SSC_Resource-Blog_288.png)
+[2]: (https://securityscorecard.com/blog/what-is-https-and-why-is-it-essential-for-cybersecurity/SSC_Resource-Blog_288.webp)
 
 the picture is not relevant to the website or course
 
