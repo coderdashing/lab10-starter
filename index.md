@@ -7,11 +7,11 @@ __Dasarathi Narayanan's Test output__
 
 [Source Website][1]
 
-[1]: (https://www.commonmark.org/help/)
+[1]: https://www.commonmark.org/help/
 
 ![Test Picture][2]
 
-[2]: (https://securityscorecard.com/blog/what-is-https-and-why-is-it-essential-for-cybersecurity/SSC_Resource-Blog_288.webp)
+[2]: https://www.starwars.com/news/star-wars-the-hero-awakens/star-wars-the-hero-awakens-george-lucas-anthony-daniels_71335791.jpeg
 
 the picture is not relevant to the website or course
 
