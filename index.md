@@ -7,7 +7,7 @@ __Dasarathi Narayanan's Test output__
 
 [Source Website][1]
 
-[1]: https://www.commonmark.org/help/
+[1]: https://commonmark.org/help/
 
 ![Test Picture][2]
 
